@@ -58,7 +58,7 @@ http://localhost:8080/swagger-ui/index.html
 - `POST /api/orders` – Place an order  
 > All secured routes require JWT in `Authorization: Bearer <token>` header.  
 ## 👨‍💻 Author  
-- Developed by: **Your Full Name**  
+- Developed by: **Dinh Nhat Minh**  
 - 📫 GitHub: [https://github.com/xNhatMinh](https://github.com/xNhatMinh)  
 - 🔗 LinkedIn: [https://www.linkedin.com/in/nh%E1%BA%ADt-minh-34975a245/](https://www.linkedin.com/in/nh%E1%BA%ADt-minh-34975a245/)  
 ## 💡 About This Project  
